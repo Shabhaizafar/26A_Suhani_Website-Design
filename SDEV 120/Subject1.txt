@@ -13,9 +13,14 @@
 
 	🔹 UNIT 2: Algorithms & Flowcharts
 		Core topics:
-			1. Flowcharts (symbols, diagrams)
-			2. Pseudocode (writing logic in English)
-			3. Step-by-step problem solving
+			1. What is an Algorithm?
+			2. Types of Algorithms
+			3. What is a Flowchart?
+			4. Flowchart Symbols (VERY IMPORTANT 🔥)
+			5. Pseudocode (Bridge Between Algorithm & Code)
+			6. Algorithm vs Flowchart vs Pseudocode
+			7. Advantages of Flowcharts
+			8. Common Mistakes (Exam + Assignment)
 
 	🔹 UNIT 3: Number Systems (Important!)
 		Topics:

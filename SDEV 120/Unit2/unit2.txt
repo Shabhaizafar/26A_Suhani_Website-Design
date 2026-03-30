@@ -1,0 +1,29 @@
+🔹 UNIT 2: Algorithms & Flowcharts
+		Core topics:
+
+			1. What is an Algorithm?
+
+			2. Types of Algorithms
+
+            Ex : 
+            1. Simple Number Sequence
+            Write an algorithm to print:
+            1, 2, 3, 4, 5
+
+            2. Even Number Sequence
+            Write an algorithm to print first 5 even numbers:
+            2, 4, 6, 8, 10
+
+            3. Reverse Sequence
+            Write an algorithm to print numbers from 10 to 1
+
+            4. Counting Sequence
+            Write an algorithm to print numbers from 1 to n (n is given by user)
+
+			3. What is a Flowchart?
+            
+			4. Flowchart Symbols (VERY IMPORTANT 🔥)
+			5. Pseudocode (Bridge Between Algorithm & Code)
+			6. Algorithm vs Flowchart vs Pseudocode
+			7. Advantages of Flowcharts
+			8. Common Mistakes (Exam + Assignment)
