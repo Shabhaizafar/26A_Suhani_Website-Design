@@ -1,0 +1,29 @@
+🔹 UNIT 1: Introduction to Computing Logic
+		What you learn:
+			1. What is logic
+			2. What is an algorithm 
+                Ex : 
+                    Question : Add Two Numbers.
+
+                    Step : 1 Start
+                    Step : 2 Take a Input Number1
+                    Step : 3 Take a Input Number2
+                    Step : 4 Number1 + Number2
+                    Step : 5 Output
+                    Step : 6 End
+
+                Ex : Print "Hello, Username".
+                    Step : 1 Start
+                    Step : 2 Take a Input Username : Zafar
+                    Step : 3 Hello + Username
+                    Step : 4 Output : Hello,Zafar
+                    Step : 5 End
+
+			3. How computers “think”
+
+			4. What is Program ?
+
+			5. What is Programming Logic?
+			6. Types of Logic (VERY IMPORTANT)
+			7. Errors in Logic (Beginner Level)
+			8. Summary 

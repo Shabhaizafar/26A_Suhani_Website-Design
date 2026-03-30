@@ -1,0 +1,61 @@
+=> SDEV 120 – Computing Logic :-
+   --------------------------
+	🔹 UNIT 1: Introduction to Computing Logic
+		What you learn:
+			1. What is logic in programming
+			2. What is an algorithm
+			3. How computers “think”
+			4. What is Program ?
+			5. What is Programming Logic?
+			6. Types of Logic (VERY IMPORTANT)
+			7. Errors in Logic (Beginner Level)
+			8. Summary 
+
+	🔹 UNIT 2: Algorithms & Flowcharts
+		Core topics:
+			1. Flowcharts (symbols, diagrams)
+			2. Pseudocode (writing logic in English)
+			3. Step-by-step problem solving
+
+	🔹 UNIT 3: Number Systems (Important!)
+		Topics:
+			1. Binary (base 2)
+			2. Decimal (base 10)
+			3. Hexadecimal (base 16)
+
+	🔹 UNIT 4: Logic & Truth Tables
+		You learn:
+			1. Boolean logic (True/False)
+			2. AND, OR, NOT
+			3. Truth tables
+
+	🔹 UNIT 5: Operators & Expressions
+		Topics:
+			1. Relational operators (>, <, ==)
+			2. Logical operators (AND, OR)
+			3. Order of precedence (which runs first)
+
+	🔹 UNIT 6: Decision Making & Control Flow
+		You’ll study:
+			1. If–Else conditions
+			2. Decision trees
+			3. Branching logic
+	
+	🔹 UNIT 7: Basic Programming & Scripting
+		Topics:
+			1. Simple coding (basic scripts)
+			2. Translating logic → code
+			3. Intro to programming languages
+	
+	🔹 UNIT 8: Security & System Thinking
+		You learn:
+			1. Basic security concepts
+			2. Safe input handling
+			3. System thinking
+
+	🔹 UNIT 9: Software Development Skills
+		Topics:
+			1. Communication
+			2. Teamwork
+			3. Documentation
+			4. Problem-solving mindset
