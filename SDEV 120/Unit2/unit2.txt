@@ -23,7 +23,38 @@
 			3. What is a Flowchart?
             
 			4. Flowchart Symbols (VERY IMPORTANT 🔥)
+
 			5. Pseudocode (Bridge Between Algorithm & Code)
+
+                1. Print Even Numbers
+                   Write pseudocode to print all even numbers from 1 to N.
+                
+                ---------------
+                using for loop : 
+
+                    START 
+                    INPUT N
+                    FOR i = 1 TO N
+                        IF i % 2 == 0 THEN
+                            OUTPUT i
+                        END IF
+                    END FOR 
+                    END 
+
+                using while loop : 
+                
+                    START 
+                    INPUT N
+                    WHILE i = 1 TO N
+                        IF i % 2 == 0 THEN
+                            OUTPUT i
+                        END IF
+                    END WHILE 
+                    END 
+                ---------------
+
+
+
 			6. Algorithm vs Flowchart vs Pseudocode
 			7. Advantages of Flowcharts
 			8. Common Mistakes (Exam + Assignment)
