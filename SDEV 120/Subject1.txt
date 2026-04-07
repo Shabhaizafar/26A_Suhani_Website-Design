@@ -64,3 +64,6 @@
 			2. Teamwork
 			3. Documentation
 			4. Problem-solving mindset
+
+
+Task : Algorithms Flowcharts Pseudocode
